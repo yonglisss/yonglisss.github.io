@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="360" viewBox="0 0 1100 360" role="img" aria-labelledby="title desc">
+<title id="title">霍尔木兹通航：年内达标的市场概率</title>
+<desc id="desc">Polymarket十二月三十一日子市场Yes价格折算概率2.25%，并非实际通行量。</desc>
+<rect width="1100" height="360" fill="#101b2b"/>
+<g fill="#f4f7fb" font-family="sans-serif">
+<text x="45" y="62" font-size="30">霍尔木兹通航：年内达标？</text>
+<text x="45" y="105" font-size="21">门槛：IMF PortWatch七日平均通行船次 ≥ 60</text>
+<text x="45" y="160" font-size="23">Yes 市场隐含概率</text>
+<text x="950" y="160" font-size="32" text-anchor="end">2.25%</text>
+<rect x="45" y="185" width="1000" height="34" rx="5" fill="#334155"/>
+<rect x="45" y="185" width="22.5" height="34" rx="5" fill="#38bdf8"/>
+<text x="45" y="254" font-size="19">快照：2026-11-29 04:00—04:03 UTC+8（Asia/Shanghai）</text>
+<text x="45" y="288" font-size="18">当前定价，不代表实际流量、历史趋势或IMF预测</text>
+<a href="https://polymarket.com/event/strait-of-hormuz-traffic-returns-to-normal-by-december-31"><text x="45" y="328" font-size="16" fill="#7dd3fc">来源：Polymarket · strait-of-hormuz-traffic-returns-to-normal-by-december-31</text></a>
+</g></svg>
