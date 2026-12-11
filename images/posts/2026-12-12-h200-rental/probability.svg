@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420">
+<rect width="1000" height="420" fill="#101827"/>
+<g fill="#f8fafc" font-family="sans-serif"><text x="40" y="55" font-size="27">H200 十二月月均租金：独立门槛市场</text>
+<text x="40" y="115" font-size="23">高于 $6.00</text>
+<rect x="240" y="89" width="490.0" height="34" rx="5" fill="#38bdf8"/>
+<text x="745.0" y="115" font-size="23">70%</text>
+<text x="40" y="190" font-size="23">高于 $6.25</text>
+<rect x="240" y="164" width="332.5" height="34" rx="5" fill="#38bdf8"/>
+<text x="587.5" y="190" font-size="23">47.5%</text>
+<text x="40" y="265" font-size="23">高于 $6.50</text>
+<rect x="240" y="239" width="175.0" height="34" rx="5" fill="#38bdf8"/>
+<text x="430.0" y="265" font-size="23">25%</text>
+<text x="40" y="340" font-size="18">Yes 隐含概率；门槛可同时成立，不可相加</text>
+<text x="40" y="370" font-size="16">采集：2026-12-12 04:00—04:02 Asia/Shanghai (UTC+8)</text>
+<text x="40" y="397" font-size="13">来源：polymarket.com/event/h200-average-rental-price-in-december-2026</text></g></svg>
