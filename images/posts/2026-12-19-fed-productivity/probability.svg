@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="title desc">
+<title id="title">一月美联储决议：当前市场定价</title>
+<desc id="desc">Polymarket各结果Yes价格隐含概率，不是历史趋势。</desc>
+<rect width="1000" height="560" fill="#101a2c"/>
+<g font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" fill="#eef3ff">
+<text x="42" y="60" font-size="30">一月美联储决议：当前市场定价</text>
+<text x="42" y="100" font-size="18" fill="#b4c5de">2027年1月会议 · Yes价格隐含概率 · 非政策承诺</text>
+<text x="42" y="179" font-size="21">降息50基点及以上</text>
+<rect x="285" y="155" width="550" height="34" rx="5" fill="#25334a"/>
+<rect x="285" y="155" width="3.57500" height="34" rx="3" fill="#4dd0b4"/>
+<text x="855" y="179" font-size="24">0.65%</text>
+<text x="42" y="241" font-size="21">降息25基点</text>
+<rect x="285" y="217" width="550" height="34" rx="5" fill="#25334a"/>
+<rect x="285" y="217" width="1.92500" height="34" rx="3" fill="#4dd0b4"/>
+<text x="855" y="241" font-size="24">0.35%</text>
+<text x="42" y="303" font-size="21">不变</text>
+<rect x="285" y="279" width="550" height="34" rx="5" fill="#25334a"/>
+<rect x="285" y="279" width="85.2500" height="34" rx="3" fill="#4dd0b4"/>
+<text x="855" y="303" font-size="24">15.5%</text>
+<text x="42" y="365" font-size="21">加息25基点</text>
+<rect x="285" y="341" width="550" height="34" rx="5" fill="#25334a"/>
+<rect x="285" y="341" width="453.7500" height="34" rx="3" fill="#4dd0b4"/>
+<text x="855" y="365" font-size="24">82.5%</text>
+<text x="42" y="427" font-size="21">加息50基点及以上</text>
+<rect x="285" y="403" width="550" height="34" rx="5" fill="#25334a"/>
+<rect x="285" y="403" width="6.32500" height="34" rx="3" fill="#4dd0b4"/>
+<text x="855" y="427" font-size="24">1.15%</text>
+<text x="42" y="493" font-size="17">采集：2026-12-19 04:01—04:02（UTC+8）· 分项报价不强制归一</text>
+<a href="https://polymarket.com/event/fed-decision-in-january-20260729233815502"><text x="42" y="530" font-size="16" fill="#b4c5de">来源：Polymarket / fed-decision-in-january-20260729233815502</text></a>
+</g></svg>
