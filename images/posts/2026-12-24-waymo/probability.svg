@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="550" viewBox="0 0 1000 550" role="img" aria-labelledby="title desc">
+<title id="title">Waymo城市上线市场：当前Yes概率</title><desc id="desc">底特律82.5%，夏洛特82%，伦敦28.5%，波士顿20%。各城市为独立市场，并非互斥选项。</desc>
+<rect width="1000" height="550" rx="20" fill="#101827"/>
+<g font-family="sans-serif" fill="#f1f5f9"><text x="45" y="60" font-size="30">Waymo：2027年底前公众付费无人驾驶上线？</text><text x="45" y="98" font-size="19" fill="#cbd5e1">当前Yes隐含概率 · 独立城市子市场，不可相加</text>
+<text x="45" y="164" font-size="24">底特律</text><text x="45" y="244" font-size="24">夏洛特</text><text x="45" y="324" font-size="24">伦敦</text><text x="45" y="404" font-size="24">波士顿</text>
+<g fill="#28364b"><rect x="190" y="135" width="650" height="40" rx="5"/><rect x="190" y="215" width="650" height="40" rx="5"/><rect x="190" y="295" width="650" height="40" rx="5"/><rect x="190" y="375" width="650" height="40" rx="5"/></g>
+<g fill="#38bdf8"><rect x="190" y="135" width="536.25" height="40" rx="5"/><rect x="190" y="215" width="533" height="40" rx="5"/><rect x="190" y="295" width="185.25" height="40" rx="5"/><rect x="190" y="375" width="130" height="40" rx="5"/></g>
+<text x="865" y="164" font-size="24">82.5%</text><text x="865" y="244" font-size="24">82.0%</text><text x="865" y="324" font-size="24">28.5%</text><text x="865" y="404" font-size="24">20.0%</text>
+<text x="45" y="459" font-size="18" fill="#cbd5e1">采集：2026-12-24 04:01—04:02 Asia/Shanghai (UTC+8)</text>
+<text x="45" y="491" font-size="18" fill="#cbd5e1">来源：Polymarket / Gamma API · 当前快照，非历史趋势</text>
+<a href="https://polymarket.com/event/which-cities-will-waymo-launch-in-by-december-31-2027"><text x="45" y="523" font-size="14" fill="#7dd3fc">polymarket.com/event/which-cities-will-waymo-launch-in-by-december-31-2027</text></a>
+</g></svg>
