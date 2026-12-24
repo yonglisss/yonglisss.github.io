@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
+<title id="title">加拿大未锻轧铝：2027年底美国Section 232税率</title><desc id="desc">六个税率区间当前Yes隐含概率：0%税率6.50%，大于0至20%为4.35%，大于20至40%为29.00%，大于40至50%为48.50%，大于50%为4.65%，其他2.20%。</desc>
+<rect width="1200" height="650" fill="#0f172a"/>
+<g font-family="sans-serif" fill="#f8fafc"><text x="52" y="65" font-size="30" font-weight="bold">加拿大未锻轧铝：普遍税率如何定价？</text><text x="52" y="105" font-size="21" fill="#cbd5e1">2027年12月31日美国Section 232税率 · 当前市场隐含概率</text>
+<g font-size="23"><text x="52" y="174">0%</text><text x="52" y="234">大于0% 至20%</text><text x="52" y="294">大于20% 至40%</text><text x="52" y="354">大于40% 至50%</text><text x="52" y="414">大于50%</text><text x="52" y="474">其他计税形式</text></g>
+<g fill="#334155"><rect x="300" y="148" width="700" height="34" rx="5"/><rect x="300" y="208" width="700" height="34" rx="5"/><rect x="300" y="268" width="700" height="34" rx="5"/><rect x="300" y="328" width="700" height="34" rx="5"/><rect x="300" y="388" width="700" height="34" rx="5"/><rect x="300" y="448" width="700" height="34" rx="5"/></g>
+<g fill="#38bdf8"><rect data-probability="6.5" x="300" y="148" width="45.5" height="34" rx="5"/><rect data-probability="4.35" x="300" y="208" width="30.45" height="34" rx="5"/><rect data-probability="29" x="300" y="268" width="203" height="34" rx="5"/><rect data-probability="48.5" x="300" y="328" width="339.5" height="34" rx="5"/><rect data-probability="4.65" x="300" y="388" width="32.55" height="34" rx="5"/><rect data-probability="2.2" x="300" y="448" width="15.4" height="34" rx="5"/></g>
+<g font-size="24" text-anchor="end"><text x="1135" y="174">6.50%</text><text x="1135" y="234">4.35%</text><text x="1135" y="294">29.00%</text><text x="1135" y="354">48.50%</text><text x="1135" y="414">4.65%</text><text x="1135" y="474">2.20%</text></g>
+<text x="52" y="530" font-size="20" fill="#cbd5e1">采集：2026-12-25 04:02 Asia/Shanghai（UTC+8） · 横轴满格100%</text><text x="52" y="563" font-size="19" fill="#cbd5e1">未归一化；非历史走势。企业/项目优惠不计入该市场的普遍税率。</text>
+<a href="https://polymarket.com/event/section-232-rate-on-canadian-primary-aluminum"><text x="52" y="604" font-size="17" fill="#7dd3fc">来源：polymarket.com/event/section-232-rate-on-canadian-primary-aluminum</text></a>
+</g></svg>
